@@ -1,0 +1,1 @@
+Something that happens in your mind. See also [idea](Idea)
